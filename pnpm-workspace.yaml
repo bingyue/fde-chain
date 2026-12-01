@@ -1,0 +1,10 @@
+allowBuilds:
+  esbuild: true
+  bufferutil: false
+  keccak: false
+  secp256k1: false
+  utf-8-validate: false
+# The unused Base Account 2.4 barrel imports unshipped x402 peers during SSR.
+# Coinbase Wallet uses its own 4.3.6 SDK; this pin affects only Base Account.
+overrides:
+  "@wagmi/connectors>@base-org/account": 1.1.1
